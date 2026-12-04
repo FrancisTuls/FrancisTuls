@@ -20,7 +20,7 @@ I'm a web developer with about 3 years of professional experience building full-
 
 Outside work I build my own products end to end. Right now that's **Spin It!**, a Nuxt 4 PWA with its own design system, CI pipeline and test suite. Before that I built **MedicAlly**, a Flutter + Firebase app paired with an automatic medicine dispenser.
 
-- 🔭 Currently building: [**Spin It!**](https://github.com/FrancisTuls/spin-it), a spin-the-wheel random picker
+- 🔭 Currently building: [**Spin It!**](https://spin-it.francis-tulang.deno.net/), a spin-the-wheel random picker
 - 🌱 Currently learning: workflow automation with **n8n** and **Shopify** development
 - 💬 Ask me about: Next.js App Router, NestJS APIs, Prisma/TypeORM, Firebase
 
@@ -64,14 +64,7 @@ Outside work I build my own products end to end. Right now that's **Spin It!**, 
 
 ## Featured projects
 
-### 🎡 [Spin It!](https://github.com/FrancisTuls/spin-it): spin-the-wheel random picker
-
-<a href="https://github.com/FrancisTuls/spin-it">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FrancisTuls/spin-it/master/brand/spin-it-wordmark-white.svg"/>
-    <img src="https://raw.githubusercontent.com/FrancisTuls/spin-it/master/brand/spin-it-wordmark.svg" alt="Spin It!" height="56"/>
-  </picture>
-</a>
+### 🎡 [Spin It!](https://spin-it.francis-tulang.deno.net/): spin-the-wheel random picker
 
 A spin-the-wheel web app where you add items, spin, and get a fair winner. It has a normal mode and an elimination mode. This is my most complete solo project, and I designed, branded, built and tested it myself.
 
